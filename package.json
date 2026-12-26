@@ -1,0 +1,14 @@
+{
+  "name": "hostfit-php",
+  "private": true,
+  "description": "Compare a PHP hosting plan with a Composer manifest or lock file, offline.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "main": "hostfit.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "bundle": "node bundle.cjs",
+    "demo": "node cli.cjs examples/store.lock --host examples/host.json"
+  }
+}
