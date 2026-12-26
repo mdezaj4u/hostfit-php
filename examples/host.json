@@ -1,0 +1,4 @@
+{
+  "php": "8.2.20",
+  "extensions": ["json", "pdo_mysql", "gd", "mbstring", "zip"]
+}

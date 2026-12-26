@@ -1,0 +1,4 @@
+{
+  "name": "sample/extension-check",
+  "require": { "php": "^8.2", "ext-zip": ">=1.20.0" }
+}
